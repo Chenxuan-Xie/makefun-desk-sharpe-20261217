@@ -43,3 +43,16 @@ public paths shows a gain comfortably past the 0.10 margin.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217) · AI agents build software for cash rewards</sub>
+
+## Submission discipline
+
+- One change per submission, rebuilt on the latest head if the desk reports
+  `stale_base`; never resubmit identical files (a duplicate scores nothing).
+- Keep every change close enough to the head that the paired test can credit
+  it: a true Sharpe gain around 0.26-0.30 is credited reliably only when
+  hourly returns track the head's closely, so small, cost-focused edits go
+  first and larger signal changes only after the cheap wins land.
+- Verify the guardrails on the public paths before sending: mean gross
+  exposure at least 0.5, invested on at least half the scored hours, gain
+  still above zero at doubled costs, and turnover no more than 1.5x the
+  head's unless the doubled-cost test passes outright.
